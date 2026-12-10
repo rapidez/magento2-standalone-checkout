@@ -110,11 +110,11 @@ class Index
             [
                 'json' => [
                     'mask' => $mask,
-                    'customer_token' => $token,
-                    'token' => $this->getRapidezToken(),
+                    'token' => $token,
                 ],
                 'headers' => [
                     'Accept' => 'application/json',
+                    'Authorization' => 'Bearer ' . $this->getRapidezToken(),
                 ]
             ]
         );
